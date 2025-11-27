@@ -1,0 +1,13 @@
+{
+  "name": "@test/swc-repro",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Minimal reproduction for Next.js SWC double minification issue",
+  "keywords": [
+    "swc",
+    "minification",
+    "bug-reproduction"
+  ],
+  "author": "Test",
+  "license": "MIT"
+}
